@@ -1,5 +1,5 @@
 # _______RAYYAN_________
-RAYYAN_REVIEW_ID = 1869703
+RAYYAN_REVIEW_ID = 1881994
 RAYYAN_LABELS = {
     "included": "Sieve Included",
     "excluded": "Sieve Excluded",
@@ -9,39 +9,50 @@ RAYYAN_LABELS = {
     "batch_pending": "Sieve Batch Pending",
 }
 RAYYAN_EXCLUSION_LABELS = [
-    "__EXR__wrong age",
+    "__EXR__wrong population",
+    "__EXR__not original data",
     "__EXR__wrong study design",
-    "__EXR__wrong intervention",
     "__EXR__wrong outcome",
-    "__EXR__animal or in vitro",
-    "__EXR__foreign language",
-    "__EXR__grey literature",
+    "__EXR__wrong reporter",
+    "__EXR__no control group",
+    "__EXR__limited quotes",
 ]
+
 
 # _______OPENAI_________
 STUDY_OBJECTIVES = """
-The objective of this review is to synthesise the available evidence on the effects of creatine supplementation on cognitive function in healthy and clinical adult populations.
+The objective of this review is to systematically identify and synthesise empirical intervention research evaluating approaches to improving student-teacher relationship quality, including evidence of effectiveness, moderators of intervention impact, and students' and teachers' perspectives on factors influencing intervention success. 
 """  # noqa: E501
 
 INCLUSION_HEADER = """
-The following is an excerpt of 2 sets of criteria. A study is considered included if it meets all the inclusion criteria. If a study meets any of the exclusion criteria, it should be excluded. Here are the 2 sets of criteria:
+The following is an excerpt of 2 sets of criteria. A study is considered included if it meets all the inclusion criteria. If a study meets any of the exclusion criteria, it should be excluded. 
+
+When applying the predefined inclusion and exclusion criteria, we must also attend carefully to variations in terminology. Different studies may use slightly different word pairings to refer to the relationship between a teacher and a school student (e.g., student-teacher, teacher-student, teacher-child, teacher-pupil, student-instructor). These terms should be treated as interchangeable for the purposes of classification. Minor differences in punctuation (e.g., hyphen, en dash, or space) or word order should not influence our classification decisions.
+
+Terms such as 'relationship quality,' 'closeness,' 'conflict,' 'dependency,' 'teacher support,' and 'attachment to teacher' may also indicate aspects of student-teacher relationship quality. These terms should be interpreted in context when evaluating whether the study meets the outcome-related inclusion criteria.
+
+Here are the 2 sets of criteria:
 """  # noqa: E501
 
 INCLUSION_CRITERIA = [
-    "Healthy or clinical adult populations aged ≥18 years. Include studies with a mean sample age of 18 years or older. If a mean age is not available, use the midpoint of the reported age range.",  # noqa: E501
-    "Randomised controlled trials (RCTs) or quasi-experimental studies with a control or placebo group.",  # noqa: E501
-    "Intervention involves oral creatine supplementation (e.g., creatine monohydrate) administered alone or as the primary active ingredient. Studies using creatine as part of a multi-ingredient supplement are included only if creatine is the sole difference between intervention and control conditions.",  # noqa: E501
-    "Quantitative measurement of at least one cognitive outcome. Examples include: (i) Memory: short-term memory, working memory, long-term recall; (ii) Executive function: attention, inhibition, cognitive flexibility, task switching; (iii) Processing speed: reaction time, rapid information processing; (iv) Higher-order cognition: reasoning, problem-solving, fluid intelligence; (v) Mood and mental fatigue: subjective cognitive fatigue, mental effort, mood state assessed in conjunction with cognitive tasks.",  # noqa: E501
+    "The focus population must include primary or secondary school students and/or teachers.",  # noqa: E501
+    "The study must be conducted in a formal education setting (i.e., in a school rather than in the general community).",  # noqa: E501
+    "Studies must present original data (i.e., quantitative, qualitative, or mixed-methods studies will be included).",  # noqa: E501
+    "Studies must include an intervention (or intervention component) that aims to improve student-teacher relationships or relationship quality. This includes interventions that target relational processes between students and teachers (e.g., improving closeness, reducing conflict, enhancing overall relationship quality).",  # noqa: E501
+    "Studies must either include a valid quantitative measure of student-teacher relationship quality OR a qualitatively assessed definition of student-teacher relationship quality. This includes clearly operationalised quantitative or qualitative assessments of student-teacher relationships (e.g., closeness, conflict, or overall relationship quality), measured using established scales or study-specific instruments.",  # noqa: E501
+    "Student-teacher relationship quality must be reported by students, teachers, or an observer of student-teacher interactions.",  # noqa: E501
+    "Quantitative studies must include an intervention group and control group (or comparison group that does not involve the STR-related component of the intervention group).",  # noqa: E501
+    # "Qualitative studies must include at least three relevant quotes related to student-teacher relationship quality. This refers to at least three verbatim excerpts across the study that explicitly reference student-teacher relational quality (e.g., closeness, conflict, overall relationship quality), rather than solely thematic summaries without supporting quotations.",  # noqa: E501
 ]
 
 EXCLUSION_CRITERIA = [
-    "Children and adolescents aged <18 years. Exclude studies with a mean sample age younger than 18 years. If the mean age is unclear, exclude if the midpoint of the age range is less than 18 years.",  # noqa: E501
-    "Studies without an experimental or quasi-experimental design, including: narrative or systematic reviews, meta-analyses, editorials, commentaries, case reports or case series, observational studies (cross-sectional, cohort, or case-control) with no intervention, and qualitative-only designs.",  # noqa: E501
-    "Intervention does not include creatine supplementation, or creatine is combined with other active compounds (e.g., caffeine, beta-alanine) without an appropriate control condition isolating the effect of creatine.",  # noqa: E501
-    "Does not include at least one quantitatively measured cognitive outcome. Studies reporting only physical performance outcomes (e.g., strength, power, body composition) without any cognitive measure are excluded.",  # noqa: E501
-    "Animal studies or in vitro research.",  # noqa: E501
-    "Full-text not available in English.",  # noqa: E501
-    "Conference abstracts, dissertations, or grey literature where insufficient methodological detail is available to assess eligibility and risk of bias.",  # noqa: E501
+    "Research conducted in pre-primary (e.g., preschool) or post-secondary (e.g., university) educational settings.",  # noqa: E501
+    "Studies that do not present original data (e.g., reviews, meta-analyses).",  # noqa: E501
+    "Studies that do not include an intervention (i.e., correlational, descriptive, theoretical, or observational studies without an intervention component).",  # noqa: E501
+    "Studies that do not examine the variable of interest of student-teacher relationship quality.",  # noqa: E501
+    "Studies in which student-teacher relationship quality is not reported by students, teachers, or an observer (e.g., reported only by parents or administrative records).",  # noqa: E501
+    "Quantitative studies that do not include a control group, or that only compare alternative interventions (i.e., both groups receive interventions that target STR quality) instead of against a control group. This includes single-group pre-post designs without a comparison group.",  # noqa: E501
+    # "Qualitative studies with fewer than three quotes addressing student-teacher relationship quality.",  # noqa: E501
 ]
 
 FULLTEXT_SCREENING_INSTRUCTIONS = """
