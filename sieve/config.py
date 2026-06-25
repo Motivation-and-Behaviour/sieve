@@ -13,6 +13,7 @@ RAYYAN_EXCLUSION_LABELS = [
     "__EXR__conference abstract",
     "__EXR__wrong population",
     "__EXR__not school-based placement context",
+    "__EXR__motivation not central",
     "__EXR__motivation not placement-linked",
     "__EXR__not initial teacher education context",
 ]
@@ -27,19 +28,20 @@ The following is an excerpt of 2 sets of criteria. A study is considered include
 """  # noqa: E501
 
 INCLUSION_CRITERIA = [
-    "Population are pre-service teachers (teacher candidates/student teachers) enrolled in a university education degree (undergraduate or postgraduate).",  # noqa: E501
-    "Must be situated in a school-based professional experience placement that forms part of Initial Teacher Education (e.g., practicum, teaching practice, internship, student teaching, field experience) with authentic school/classroom engagement under supervision. Early childhood, primary (elementary), and secondary (high school) settings are eligible where the placement is school based.",  # noqa: E501
-    "Must examine pre-service teacher motivation in the context of professional experience placement (during placement, immediately before/after, or explicitly linked to placement experiences) and treat motivation as a central construct, evidenced by either (a) a stated motivation measure (e.g., self-efficacy, SDT/need satisfaction, expectancy-value, achievement goals, interest/intrinsic motivation, engagement/commitment, controlled/external regulation, intention to stay/retention, persistence/attrition) or (b) motivation as a primary qualitative/analytical focus."  # noqa: E501
-    "Must be empirical research with original data collection and/or analysis, using qualitative, quantitative, or mixed-methods designs.",  # noqa: E501
+    "Participants must be pre-service teachers, teacher candidates, or student teachers enrolled in an Initial Teacher Education program at undergraduate or postgraduate level.",  # noqa: E501
+    "The study must be situated in a generalisable school-based professional experience placement that forms part of Initial Teacher Education, such as practicum, teaching practice, internship, student teaching, field experience, or supervised school placement. Eligible settings include early childhood, primary/elementary, middle, and secondary/high school contexts, provided the placement involves authentic supervised engagement in a routine school or classroom setting and is not limited to international placement, TESOL/EFL/ESL, foreign-language-specific, or other highly specialised placement contexts",  # noqa: E501
+    "The study must examine pre-service teacher motivation as a central construct in relation to professional experience placement. Motivation may include constructs such as autonomous or controlled motivation, intrinsic or extrinsic motivation, expectancy-value beliefs, achievement goals, interest, engagement, commitment, intention to teach, intention to remain in teaching, persistence, attrition, basic psychological need satisfaction or frustration, or self-efficacy only where it is explicitly framed as motivational or directly linked to motivational outcomes."  # noqa: E501
+    "The study must be empirical research with original data collection and/or original data analysis, using qualitative, quantitative, or mixed-methods designs.",  # noqa: E501
 ]
 
 EXCLUSION_CRITERIA = [
-    "Studies that are non-empirical or not a research study, such as an editorial, opinion/commentary piece, conceptual/theoretical paper without original data, protocol, book review, or other item lacking original analysis.",  # noqa: E501
+    "Studies that are non-empirical or not a research study, including editorials, opinion or commentary pieces, conceptual or theoretical papers without original data, protocols, book reviews, literature reviews without original analysis, or other items lacking original empirical analysis.",  # noqa: E501
     "Exclude conference abstracts or conference proceedings.",  # noqa: E501
-    "Participants are not pre-service teachers in Initial Teacher Education (e.g., in-service teachers only, teacher educators only without a pre-service focus, school students, or general university students not in teacher education).",  # noqa: E501
-    "The experience is not a school-based professional placement (e.g., campus-based simulation, coursework-only experiences, micro-teaching, peer teaching, or activities without authentic school/classroom placement engagement).",  # noqa: E501
-    "Studies that discuss motivation in a way that is not connected to professional experience placement (e.g., motivation for coursework, general academic motivation, or motivation unrelated to practicum/internship/student teaching).",  # noqa: E501
-    "Studies that are not situated within Initial Teacher Education professional experience (e.g., induction/early career teacher programs, in-service professional learning placements, or other contexts not part of formal ITE practicum/internship requirements).",  # noqa: E501
+    "Studies where the participants are not pre-service teachers in Initial Teacher Education, including studies focused only on in-service teachers, early career teachers, mentor teachers, teacher educators, school students, or general university students not enrolled in teacher education.",  # noqa: E501
+    "Studies where the experience is not a school-based professional placement. Examples of exposures that should be excluded are campus-based simulation, coursework-only experiences, micro-teaching, peer teaching, role-play, laboratory-based teaching activities, international placements, TESOL/EFL/ESL or foreign-language-specific placements, subject- or domain-specific placement contexts that cannot reasonably generalise to teacher education placements more broadly, or other activities without authentic supervised engagement in a routine school or classroom placement.",  # noqa: E501
+    "Studies where motivation is not a central construct. This includes studies that mention motivation only incidentally, treat motivation as background context only, or examine self-efficacy, confidence, preparedness, competence, attitudes, stress, wellbeing, identity, or perceptions without explicitly framing these as motivational constructs or linking them to motivational outcomes such as intention, persistence, engagement, commitment, retention, attrition, autonomous motivation, controlled motivation, or basic psychological needs.",  # noqa: E501
+    "Studies where motivation is examined but is not explicitly linked to school-based professional experience placement. This includes studies focused on general academic motivation, motivation for coursework, motivation to enter teacher education, motivation to choose teaching as a career, or motivation unrelated to practicum, internship, student teaching, field experience, or supervised school placemen",  # noqa: E501
+    "Studies that are not situated within Initial Teacher Education professional experience, including induction programs, early career teacher programs, in-service professional learning, teacher professional development, workplace training, or other contexts not forming part of formal pre-service teacher practicum, internship, student teaching, or supervised school placement requirements.",  # noqa: E501
 ]
 
 FULLTEXT_SCREENING_INSTRUCTIONS = """
