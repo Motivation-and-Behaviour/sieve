@@ -15,7 +15,7 @@ from sieve.datamodels import ScreeningDecision
 
 
 class OpenAIManager:
-    def __init__(self, api_key: str | None = None, model: str = "gpt-5.2"):
+    def __init__(self, api_key: str | None = None, model: str = "gpt-5.6-sol"):
         if api_key is None:
             api_key = load_token("OPENAI_TOKEN")
 

@@ -230,7 +230,7 @@ class IntegrationManager:
         unscreened_fulltexts: list | None,
         max_batch_size_abs: int = 1000,
         max_batch_size_ft: int = 100,
-        max_num_batches_per_type: int = 3,
+        max_num_batches_per_type: int = 10,
     ):
         try:
             if unscreened_abstracts:
